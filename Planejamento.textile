@@ -1,13 +1,13 @@
-* Processo e planejamento preliminar
+* "Processo e planejamento preliminar":https://drive.google.com/open?id=16AnCWKNdyGe7wqcEVKrFuKzmDwrKj5Mk
 Foi nosso primeiro passo na concepção.
 
 
 
 
-* Relatório de estimativas do Projeto
+* "Relatório de estimativas do Projeto.":https://drive.google.com/open?id=13HlvbhMb0CWbZSCYPH0jxfb4UEFkMPZu
 Foi feito o levantamento de requisitos do documentos fornecido pelos criadores do protótipo do projeto Easy Exam. E fizemos as estimativas do projeto em APF, Kloc, Cocomo e Planning Poker.
 
 
 
-"Test":https://docs.google.com/spreadsheets/d/1o5OS9S7wwG5Z1a8B21MQolaKAzS69jg8SQsu2UubvnA/edit#gid=316947234
+* "Plano de Riscos.":https://drive.google.com/open?id=13SYGI13u9Vhvt3RVJ_cfxBOWSm1i1HoZ
 Após o planejamento foram mapeados alguns riscos quanto ao seu desenvolvimento como passos para supera-los.
