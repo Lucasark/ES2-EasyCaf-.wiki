@@ -1,0 +1,1 @@
+Segue a organização e o motivo dos card do projeto
