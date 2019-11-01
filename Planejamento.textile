@@ -11,3 +11,6 @@ Foi feito o levantamento de requisitos do documentos fornecido pelos criadores d
 
 * "Plano de Riscos.":https://drive.google.com/open?id=13SYGI13u9Vhvt3RVJ_cfxBOWSm1i1HoZ
 Após o planejamento foram mapeados alguns riscos quanto ao seu desenvolvimento como passos para supera-los.
+
+* "EAP":https://drive.google.com/open?id=16j1MO7EFro1OVNHyQOHRf_57-sBARbAY
+Estrutura analítica do projeto, delimitado pelo grupo da Cafezeiro Software em reunião inicial.
